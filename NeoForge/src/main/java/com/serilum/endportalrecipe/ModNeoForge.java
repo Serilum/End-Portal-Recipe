@@ -1,7 +1,7 @@
 package com.serilum.endportalrecipe;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.endportalrecipe.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.endportalrecipe.neoforge.events.NeoForgeEndPortalEvent;
 import com.serilum.endportalrecipe.util.Reference;

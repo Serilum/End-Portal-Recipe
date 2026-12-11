@@ -1,6 +1,6 @@
 package com.serilum.endportalrecipe.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.endportalrecipe.util.Reference;
 
 import java.util.Arrays;
